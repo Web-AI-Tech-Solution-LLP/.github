@@ -19,8 +19,4 @@ We are a Leading IT company based in Kanpur, India, delivering scalable software
 • 📧 Email: info@webaitechsolution.com
 • 📞 Phone / WhatsApp: +91 9696026985
 • 🏢 Location: STPI 8th Floor, UPSIDA Complex, Lakhanpur, Kanpur - 208024, UP, India
-• 🔗 Socials: https://www.facebook.com/webaitechsolution
-              https://www.instagram.com/web_aitech
-              https://www.linkedin.com/company/webaitechsolution
-              https://www.youtube.com/@web_aitech
-              https://x.com/web_aitech
+• 🔗 Socials: https://www.facebook.com/webaitechsolution • https://www.instagram.com/web_aitech • https://www.linkedin.com/company/webaitechsolution • https://www.youtube.com/@web_aitech • https://x.com/web_aitech

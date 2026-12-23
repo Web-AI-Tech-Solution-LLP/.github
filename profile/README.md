@@ -2,7 +2,6 @@
 
 Creative Thinking • Smart Development • Result-Driven Strategy
 We are a Leading IT company based in Kanpur, India, delivering scalable software systems, intelligent automation, and growth-focused digital solutions for modern businesses.
-🌐 Website: webaitechsolution.com
 
 🚀 Core Solutions & Services
 
